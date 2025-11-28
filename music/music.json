@@ -1,0 +1,23 @@
+[
+    {
+        "name": "把回忆拼好给你",
+        "audio_url": "音乐/把回忆拼好给你.mp3",
+        "singer": "王贰浪",
+        "cover": "图片/OIP-C1.jpg",
+        "time": "06:21"
+    },
+    {
+        "name": "罗生门",
+        "audio_url": "音乐/罗生门.mp3",
+        "singer": "梨冻紧",
+        "cover": "图片/OIP-C2.jpg",
+        "time": "04:03"
+    },
+    {
+       "name": "与我无关",
+        "audio_url": "音乐/与我无关.mp3",
+        "singer": "阿冗",
+        "cover": "图片/OIP-C3.jpg",
+        "time": "04:00" 
+    }
+]
