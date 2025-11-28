@@ -2,7 +2,7 @@ const mysql = require('mysql');
 const pool = mysql.createPool({
     host: 'localhost',
     user: 'root',
-    password: '@Hl20041120',
+    password: '*********',
     database: 'user_one',
     connectionLimit: 10 // 设置连接池大小
 })
